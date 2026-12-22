@@ -1,0 +1,99 @@
+{
+  "name": "my-apm",
+  "owner": {
+    "name": "MichaelGurevich",
+    "url": "https://github.com/MichaelGurevich"
+  },
+  "plugins": [
+    {
+      "name": "asdlc",
+      "description": "Agentic SDLC bundle: refine an idea with ideation and to-idea, grill the plan with grill-me, write it up with to-spec, review and revise it with spec-review and spec-revise, break it into tickets with to-tickets, then build each ticket test-first with implement-tdd and review the change with code-review, then exercise the feature in the running app with exercise and verify it against its spec with verify.",
+      "version": "0.1.0",
+      "source": "./packages/asdlc"
+    },
+    {
+      "name": "plan",
+      "description": "Refine a rough idea before grill-me: ideation interviews the user about it without technical detail, and to-idea writes the conversation up as an idea brief in a Markdown file.",
+      "version": "0.1.0",
+      "source": "./packages/plan"
+    },
+    {
+      "name": "design",
+      "description": "Design bundle: grill a plan with grill-me, write it up with to-spec, review it with spec-review and revise it with spec-revise, then break it into tickets with to-tickets.",
+      "version": "0.1.0",
+      "source": "./packages/design"
+    },
+    {
+      "name": "grill-me",
+      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
+      "version": "0.1.0",
+      "source": "./packages/grill-me"
+    },
+    {
+      "name": "to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "version": "0.1.0",
+      "source": "./packages/to-spec"
+    },
+    {
+      "name": "spec-review",
+      "description": "Review a spec through the lenses that apply to it (requirements, NFRs, security, privacy, architecture, operability, testing, delivery), one agent per lens, and merge their findings into one report. Use when the user wants a spec reviewed before it is broken into tickets.",
+      "version": "0.1.0",
+      "source": "./packages/spec-review"
+    },
+    {
+      "name": "spec-revise",
+      "description": "Revise a spec from its spec-review report, by walking the user through each finding, agreeing the changes, and writing them into the spec. Use after spec-review, when the user wants to act on its findings.",
+      "version": "0.1.0",
+      "source": "./packages/spec-revise"
+    },
+    {
+      "name": "to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "version": "0.1.0",
+      "source": "./packages/to-tickets"
+    },
+    {
+      "name": "build",
+      "description": "Build bundle: implement each ticket test-first with implement-tdd, then review the change with code-review.",
+      "version": "0.1.0",
+      "source": "./packages/build"
+    },
+    {
+      "name": "tdd",
+      "description": "Implement one ticket from to-tickets test-first, by coordinating red, green and refactor agents. Use when the user wants a ticket built with TDD or mentions \"red-green-refactor\".",
+      "version": "0.1.0",
+      "source": "./packages/tdd"
+    },
+    {
+      "name": "code-review",
+      "description": "Review a code change through the lenses that apply to it (correctness, spec conformance, standards, design, tests, security, performance, operability), one agent per lens, and merge their findings into one report. Use when the user wants a branch, PR, ticket's work or uncommitted changes reviewed before merging.",
+      "version": "0.1.0",
+      "source": "./packages/code-review"
+    },
+    {
+      "name": "test",
+      "description": "Test bundle: exercise the built feature end to end in the running app with exercise, then verify it against its spec and tickets with verify.",
+      "version": "0.1.0",
+      "source": "./packages/test"
+    },
+    {
+      "name": "exercise",
+      "description": "Exercise a built feature end to end by launching the app and driving it through the spec's user stories as a user would, one agent per scenario, recording evidence and defects in one report. Use when the user wants a feature checked in the running app, not just by its tests.",
+      "version": "0.1.0",
+      "source": "./packages/exercise"
+    },
+    {
+      "name": "verify",
+      "description": "Verify a built feature against its spec and tickets by running the test suite and tracing every user story and acceptance criterion to the tests that prove it, one read-only agent per ticket plus one for the spec, merged into one traceability report. Use when the user wants to know whether a feature is done before shipping it.",
+      "version": "0.1.0",
+      "source": "./packages/verify"
+    },
+    {
+      "name": "wait-what",
+      "description": "Stop. That last message did not land: re-pitch it.",
+      "version": "0.1.0",
+      "source": "./packages/wait-what"
+    }
+  ]
+}
